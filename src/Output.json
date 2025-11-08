@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "file_name": "sample_vendor_contract.pdf",
+  "clauses_detected": [
+    {
+      "id": 1,
+      "clause_type": "Payment Clause",
+      "text": "The payment shall be made within 30 days of invoice receipt. Late payment will attract a 5% penalty.",
+      "risk_score": 0.85,
+      "risk_level": "High",
+      "keywords_matched": ["payment", "penalty", "late"],
+      "highlighted_text": "<mark style='background-color: #ff4d4d;'>Late payment will attract a 5% penalty</mark>"
+    },
+    {
+      "id": 2,
+      "clause_type": "Confidentiality Clause",
+      "text": "Both parties agree to maintain strict confidentiality of client data.",
+      "risk_score": 0.20,
+      "risk_level": "Low",
+      "keywords_matched": ["confidentiality", "data"],
+      "highlighted_text": "<mark style='background-color: #99ff99;'>confidentiality</mark>"
+    },
+    {
+      "id": 3,
+      "clause_type": "Termination Clause",
+      "text": "Either party may terminate this agreement with a 30-day written notice.",
+      "risk_score": 0.45,
+      "risk_level": "Medium",
+      "keywords_matched": ["termination", "notice"],
+      "highlighted_text": "<mark style='background-color: #ffff66;'>terminate this agreement</mark>"
+    }
+  ],
+  "summary": {
+    "high_risk_count": 1,
+    "medium_risk_count": 1,
+    "low_risk_count": 1,
+    "overall_risk_level": "Medium",
+    "key_findings": [
+      "High-risk payment clause detected with penalty terms.",
+      "Termination clause rated medium risk due to short notice period."
+    ]
+  },
+  "processing_time": "3.42 seconds"
+}

@@ -1,0 +1,16 @@
+{
+  "file_name": "sample_vendor_contract.pdf",
+  "file_type": "pdf",
+  "file_path": "./sample_contracts/sample_vendor_contract.pdf",
+  "modules": {
+    "ocr_extraction": true,
+    "clause_detection": true,
+    "risk_scoring": true,
+    "highlight_output": true
+  },
+  "metadata": {
+    "uploaded_by": "Procurement Manager",
+    "date_uploaded": "2025-11-08",
+    "language": "en"
+  }
+}

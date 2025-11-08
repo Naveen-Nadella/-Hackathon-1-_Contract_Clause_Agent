@@ -1,0 +1,346 @@
+clause,type,risk,risk_numeric
+CACD,general,low,0.2
+Unit-1,general,low,0.2
+Crypt Analysis & Cyber Defence,general,low,0.2
+¢ Why?,general,low,0.2
+¢ To make secure communication,general,low,0.2
+° Cryptology:,general,low,0.2
+* Cryptography,general,low,0.2
+* Cryptanalysis,general,low,0.2
+def,general,low,0.2
+¢ Cryptology is the study of the conversion of plain text to ciphertext,general,low,0.2
+and vice versa.,general,low,0.2
+¢ Cryptography is defined as the study of rules and regulations that,general,high,1.0
+protect data from unauthorized access,general,low,0.2
+¢ Cryptanalysis is the study of cryptographic algorithms for breaking,general,low,0.2
+the secret codes.,general,low,0.2
+Network security model,general,low,0.2
+Cryptography,general,low,0.2
+Transmitted,general,low,0.2
+Soh Cipher Text > 5°:,general,low,0.2
+i io E¢,general,low,0.2
+Decryption,general,low,0.2
+Algorithm,general,low,0.2
+security Approaches,general,low,0.2
+e Prevention,general,low,0.2
+"* Before attack, trying to avoid, prevent the threats by identifying the",general,low,0.2
+underlying causes,general,low,0.2
+¢ Protection:,general,low,0.2
+¢ It takes place when threats are ready to occur,general,low,0.2
+"¢ Control, defend & eliminate the threat",general,low,0.2
+e Resilience:,general,low,0.2
+"¢ Threat already occurred, as soon as threat occur, follow a specific",general,low,0.2
+mechanism to recover from threat.,general,low,0.2
+Principles of security,general,low,0.2
+¢ Confidentiality,confidentiality,low,0.2
+¢ Data should be known only to sender and receiver,general,low,0.2
+° Integrity,general,low,0.2
+¢ Data sent from sender to receiver without any modification of data,general,low,0.2
+° Availability,general,low,0.2
+"¢ Data should be available to the receiver in all forms (read, write, edit etc.)",general,low,0.2
+security services,general,low,0.2
+¢ Authentication:,general,low,0.2
+* Getting official permission to access the website/server,general,low,0.2
+¢ The user credentials must be valid,general,low,0.2
+° Ex: email login,general,low,0.2
+¢ Authorization (access control):,general,low,0.2
+"¢ After having access to website, up to what extent you have access to",general,low,0.2
+particular website/server,general,low,0.2
+"¢ Ex: login, restrict to modify the data, controlling the access",general,low,0.2
+Cont,general,low,0.2
+¢ Non-repudiation:,general,low,0.2
+"* Once a message is transferred between sender and receiver, both should",general,low,0.2
+claim each other,general,low,0.2
+¢ Both A and B should acknowledge,general,low,0.2
+"¢ Ex: An order through e-commerce, customer can’t tell accidentally |",general,low,0.2
+ordered/ paid.,general,low,0.2
+¢ Auditing/ Analysis:,general,low,0.2
+"¢ Audit team will have entire data of communication like who is sending,",general,low,0.2
+"receiving, what data, form of data, on which device, channel of travelling",general,low,0.2
+data etc.,general,low,0.2
+Security attacks,general,low,0.2
+¢ Any action that compromises the security of information is called,general,low,0.2
+security attack,general,low,0.2
+° 2 types:,general,low,0.2
+e Passive,general,low,0.2
+¢ Active,general,low,0.2
+Passive attacks,general,low,0.2
+¢ The intruder just observe the data over communication channel,general,low,0.2
+But unable to modify it. It is passive attack,general,low,0.2
+° 1. Release of message contents,general,low,0.2
+° 2. Traffic analysis,general,low,0.2
+Release of msg content,general,low,0.2
+Traffic analysis,general,low,0.2
+BOB OBSERVES THE PATTERN OF,general,low,0.2
+MESSAGES EXCHANGED BETWEEN,general,low,0.2
+BOB,general,low,0.2
+LILY AND JOHN.,general,low,0.2
+Active attacks,general,low,0.2
+¢ Intruder able to observe and modify the data,general,low,0.2
+° Types:,general,low,0.2
+¢ Masquerade,general,low,0.2
+¢ Modification of message,general,low,0.2
+¢ Replay,general,low,0.2
+¢ DOS,general,low,0.2
+Masquerade,general,low,0.2
+BOB PRETENDS TO BE LILY,general,low,0.2
+BOB,general,low,0.2
+replay,general,low,0.2
+CAPTURES THE MESSAGE AND RESEND,general,low,0.2
+IT TO (CAN SEND MULTIPLE TIMES),general,low,0.2
+BOB,general,low,0.2
+LILY,general,low,0.2
+modification of msg,general,low,0.2
+MODIFIES THE MESSAGE AND,general,low,0.2
+BOB ON SEND TO JOHN,general,low,0.2
+Denial of service,general,low,0.2
+OVERLOAD THE SERVER BY GIVING,general,low,0.2
+FALSE REQUEST,general,low,0.2
+LILY,general,low,0.2
+dos,general,low,0.2
+ATTACKER,general,low,0.2
+=,general,low,0.2
+FLOODED HTTP,general,low,0.2
+REQUESTS,general,low,0.2
+~~ LEGITIMATE x<,general,low,0.2
+& HTTP REQUESTS,general,low,0.2
+“SS,general,low,0.2
+USER,general,low,0.2
+WEBSERVER,general,low,0.2
+Classification of cryptographic systems,general,low,0.2
+¢ Based on type of operation,general,low,0.2
+* Based on no of keys,general,low,0.2
+* Based on processing the cipher text,general,low,0.2
+Based on type of operation,general,low,0.2
+¢ Substitution techniques,general,low,0.2
+"¢ The elements in plain text are mapped to other elements, get cipher text",general,low,0.2
+¢ Ex: good xyyz,general,low,0.2
+¢ Monoalphabetic and Polyalphabetic,general,low,0.2
+* Transposition techniques:,general,low,0.2
+"¢ The elements in PT are rearranged, get CT",general,low,0.2
+* ex: good>odog,general,low,0.2
+Based on no of keys,general,low,0.2
+¢ Symmetric key encryption:,general,low,0.2
+¢ Private key only,general,low,0.2
+* Conventional,general,low,0.2
+¢ Same key for both encryption and decryption,general,low,0.2
+¢ Asymmetric key encryption:,general,low,0.2
+¢ Both public and private keys,general,low,0.2
+"¢ Public key for encryption, private key for decryption",general,low,0.2
+Based on processing the cipher text,general,low,0.2
+* Block cipher:,general,low,0.2
+¢ Message is divided into blocks and process each block and get,general,low,0.2
+corresponding output block,general,low,0.2
+¢ Ex: uni ver sit y,general,low,0.2
+° xyZ pqs mnot,general,low,0.2
+¢ Stream cipher:,general,low,0.2
+¢ Msg is divided into individual elements/bits and corresponding CT,general,low,0.2
+generated,general,low,0.2
+° Ex:abcd,general,low,0.2
+* Pars,general,low,0.2
+1. Bell-LaPadula Model,general,low,0.2
+2. Biba Model,general,low,0.2
+"eae —_——>_ 3, clarawieonimodel f",general,low,0.2
+Models,general,low,0.2
+4. Brewer-Nash Model,general,low,0.2
+5. Harrison-Ruzzo-,general,low,0.2
+Ullman,general,low,0.2
+Focus: Confidentiality,confidentiality,low,0.2
+Rules,general,low,0.2
+Focus: Data Integrity,general,low,0.2
+Rules,general,low,0.2
+Focus: Information,general,low,0.2
+Integrity,general,low,0.2
+Access Processes,general,low,0.2
+Focus: Conflict of,general,low,0.2
+Interest,general,low,0.2
+Key Features,general,low,0.2
+Focus: Information,general,low,0.2
+Flow,general,low,0.2
+Key Features,general,low,0.2
+No Read-Up,general,low,0.2
+No Write-Down,general,low,0.2
+Strong Star:,general,low,0.2
+Same Level Only,general,low,0.2
+No Write-Up,general,low,0.2
+No Read-Down,general,low,0.2
+Transformation,general,low,0.2
+Process,general,low,0.2
+Integration Verification,general,low,0.2
+Process,general,low,0.2
+Data Segregation,general,low,0.2
+Dynamic Access,general,low,0.2
+Control,general,low,0.2
+Discretionary,general,low,0.2
+Access Control,general,low,0.2
+Access Matrix,general,low,0.2
+security,general,low,0.2
+Model,general,low,0.2
+CIA Triad,general,low,0.2
+¢ The CIA triad plays an important role in shaping,general,low,0.2
+policies and practices aimed at safeguarding,general,low,0.2
+information.,general,low,0.2
+* Confidentiality ensures that sensitive information is ay FIDENTIANS,confidentiality,low,0.2
+accessible only to authorized individuals or systems,general,low,0.2
+and prevents unauthorized access.,general,low,0.2
+¢ Integrity ensures that data remains unaltered during,general,low,0.2
+transmission or storage. If the data is modified in,general,low,0.2
+"any way, its integrity is compromised.",general,low,0.2
+INTEGRITY AVAILABILITY,general,low,0.2
+"¢ Availability ensures that the network, systems, and",general,low,0.2
+data are accessible and operational for users when,general,low,0.2
+needed.,general,low,0.2
+Caesar Cipher,general,low,0.2
+The Caesar cipher is a simple encryption technique that,general,low,0.2
+was used by Julius Caesar to send secret messages to,general,low,0.2
+his allies.,general,low,0.2
+It works by shifting the letters in the plaintext message by,general,low,0.2
+"a certain number of positions, Known as the ""shift"" or",general,low,0.2
+"""key"".",general,low,0.2
+"It's simply a type of substitution cipher, i.e., each letter of",general,low,0.2
+a given text is replaced by a letter with a fixed number of,general,low,0.2
+positions down the alphabet.,general,low,0.2
+"For example, with a shift of 1, A would be replaced by B, B",general,low,0.2
+"would become C, and so on.",general,low,0.2
+"Caesar cipher to encrypt the message ""HELLO"" with a",general,low,0.2
+shift of 3:,general,low,0.2
+"*HDK, EDH, LOO, LOO, ODOR",general,low,0.2
+¢ The encrypted text is KHOOR,general,low,0.2
+NINDoMOVOAwWUOT—-aAwY~4utsZOaACeHrFD>SX>,general,low,0.2
+>+|>NaeofJowvnor—-axyusz0a0enrr>2~x,general,low,0.2
+XX >NtnNVOAWLOT—-AYIGSZOCAOCaeMHNFIDSS,general,low,0.2
+SISX>NImMVOWUOT—-avYIsZOCACeMHED>S,general,low,0.2
+>> SxKX>NIMDVOWLUT—-aAYIsZOCACeMHeE-D,general,low,0.2
+slob >=xBE)nc«nvouwu 0 r-sayvsusz0acaeur,general,low,0.2
+FIFD>SK>NEIMOOWLOUT—-HaHvYIzEZOAOaN,general,low,0.2
+ulnEFo>sx>NeofPowuvror—-s-visz00a0a,general,low,0.2
+eenrF-D>SsxyNaqtmovagwvwOor—--ywvyizZz0a00,general,low,0.2
+OlOenNrFD>F>SX>-NeIEMOVAWLOUT—-aAYYUFEZOa,general,low,0.2
+aladgenrod>sSsxr>Naetmnvagweor—-a“vxu4=tzZzO,general,low,0.2
+OjOa Ce nrFI>SX>NEmMvVOwWLOT—-HVYIA=Z,general,low,0.2
+Z2iZOAOeTHMKFDFSXHSHNAEMVOWULOT—AHYVIS,general,low,0.2
+SlSZoaOoenrI>S>SX>+NIEMDVOwWUOOT—-Ayv4,general,low,0.2
+Saja S200 Ce nr r>SsxX>F>NeIMVAWLYUI-—-—~,general,low,0.2
+Mie ouSZOQHOCOeHNFDI>SSXO>NeEMVOWLOT-—,general,low,0.2
+SovsStZOoOaorewmntaS>SxXr>Naetmvguwuw ore,general,low,0.2
+—|I]- S~MIASZOACKHFDSSXHNIAMDVAWLOL,general,low,0.2
+Tr-—-aAesutZoacenrrar>sx> Init novawuy,general,low,0.2
+OODT-amvrstZoaorenrd>esKXxrNetmvagwe,general,low,0.2
+uuOr—-mayvyisttSZoOoactntroda>Fsxr>naetmvaw,general,low,0.2
+wun ODT—-sayryiasZoacrentrd>sx>eNnaetoavada,general,low,0.2
+qyNOwwor—-av~sstzZoOAOecMHrFD>SSX>SNAIAOV,general,low,0.2
+VJUQwLOT—-avY~4tsZoaoenrada>sxX>-Naia,general,low,0.2
+gimavuguuOtT—-myvystFZO0OaGCeHntrFI>S>SXONE,general,low,0.2
+a\qm0Owufgr-s—vizzoacenta>Sx>N,general,low,0.2
+ImvugwuOtT—-svsisz=ZOACeHVeEFDSSX>N,general,low,0.2
+» _,general,low,0.2
+COB,general,low,0.2
+=) o Lo,general,low,0.2
+> _ rome,general,low,0.2
+¢ ® ££ pO,general,low,0.2
+x Cc saz: oOo an,general,low,0.2
+D o Tot c,general,low,0.2
+Ss.3 «6@&B 8,general,low,0.2
+oO: 0) ©O6 roe,general,low,0.2
+Qo £ € oO ~,general,low,0.2
+ce pe ~ oo © LL,general,low,0.2
+op £ g4N CF Wu,general,low,0.2
+OC n N © o fo),general,low,0.2
+op i) ee oe ont =_l,general,low,0.2
+re} o Darr n Ni,general,low,0.2
+5” 0 crr Cc ue,general,low,0.2
+Q DS Oo > w ® Ww,general,low,0.2
+2.2 Ppoc lok,general,low,0.2
+So = EOD © -,general,low,0.2
+c a 2 Ke) o e,general,low,0.2
+Soe pe < Sac 77),general,low,0.2
+ars) oO < N z =,general,low,0.2
+— ® ip) c ®,general,low,0.2
+WO So 8 ZRa. re 7,general,low,0.2
+Cc a2 z oO 9 fo) Os w,general,low,0.2
+= as _,general,low,0.2
+"eSe,ess s £ EQ¥",general,low,0.2
+ok so MO SES oO Ca <er,general,low,0.2
+(0) Oo,general,low,0.2
+¢ ES O38 soe 2 + OF >,general,low,0.2
+— —,general,low,0.2
+O eo 22 ofS Bee 2LO,general,low,0.2
+c& +o = O o> Q w,general,low,0.2
+”n — rP2Q0 Oy Il 4 fe),general,low,0.2
+rad) = } oo ee Oo (0) — Lu,general,low,0.2
+o2£ ¢S COLD Q> w wo ME,general,low,0.2
+Fo sh 28o 22 FES,general,low,0.2
+rad) 25 BY 2H oe 1 oL,general,low,0.2
+O o> God QR ce an),general,low,0.2
+Og n n o,general,low,0.2
+"Cc £&S5 col, ©. os yk RE",general,low,0.2
+0H 69 CGHBSyH £D FS LS 2,general,low,0.2
+1018) © evn OOO BE FGEaFeASE,general,low,0.2
+op oD Qeso0Qqa oy O SO © e e,general,low,0.2
+=o” £©OT Coen £O cS x<,general,low,0.2
+>3S Fo FeyPO FY Ww Ww,general,low,0.2
+e e e e e e,general,low,0.2
+¢ Vernam Cipher is a method of encrypting,general,low,0.2
+alphabetic text. It is one of the Substitution,general,low,0.2
+techniques for converting plain text into cipher,general,low,0.2
+text.,general,low,0.2
+"¢ In this mechanism, we assign a number to each",general,low,0.2
+". character of the Plain-Text, like (a=0,b=1,c=",general,low,0.2
+"Vernem Cipher 2, ...2= 25).",general,low,0.2
+Or * We take a key to encrypt the plain text whose _,general,low,0.2
+"¢ Encryption --> E, = (P, ®@ K,) mod 26",general,low,0.2
+* Example:,general,low,0.2
+° Plain Text: HELLO,general,low,0.2
+° Keyword: PLUTO,general,low,0.2
+"¢ Ciphertext: 24,9, 25,24,0 (YJZYA)",general,low,0.2
+Playfair Cipher,general,low,0.2
+¢ In playfair cipher unlike traditional cipher we encrypt a pair of alphabets(digraphs),general,low,0.2
+instead of a single alphabet.,general,low,0.2
+¢ The algorithm consists of 2 steps:,general,low,0.2
+° Generate the key Square (5x5): The key square is a 5x5 grid of alphabets that,general,low,0.2
+acts as the key for encrypting the plaintext. Each of the 25 alphabets must be,general,low,0.2
+unique and one letter of the alphabet (usually J) is omitted from the table (as,general,low,0.2
+"the table can hold only 25 alphabets). If the plaintext contains J, then it is",general,low,0.2
+replaced by I.,general,low,0.2
+¢ The initial alphabets in the key square are the unique alphabets of the key in,general,low,0.2
+the order in which they appear followed by the remaining letters of the,general,low,0.2
+alphabet in order.,general,low,0.2
+¢ Algorithm to encrypt the plain text: The plaintext is split into pairs of two letters,general,low,0.2
+"(digraphs). If there is an odd number of letters, a Z is added to the last letter.",general,low,0.2
+Key > MONARCHY,general,low,0.2
+¢ Plain Text: instruments Playfair Cipher -,general,low,0.2
+° After Split : ‘in’ ‘st’ 'ru' ‘me! ‘nt! ‘sz’ Example,general,low,0.2
+¢ Explanation: Pair cannot be made with same letter.,general,low,0.2
+Break the letter in single and add a bogus letter to,general,low,0.2
+the previous letter. Here 'z' is the bogus letter.,general,low,0.2
+¢ Cipher Text:,general,low,0.2
+* Plain Text: hello,general,low,0.2
+¢ After Split: ‘he’ ‘lx’ ‘To’ ('x’ is the bogus,general,low,0.2
+letter),general,low,0.2
+¢ Cipher Text:,general,low,0.2
+¢ Plain Text: helloe,general,low,0.2
+¢ After Split: ‘he’ ‘x’ ‘lo’ ‘ez’ ('x' and '%' are the,general,low,0.2
+bogus letters),general,low,0.2
+¢ Explanation: If the letter is standing alone in the,general,low,0.2
+"process of pairing, then add an extra bogus letter",general,low,0.2
+with the alone letter.,general,low,0.2
+M,general,low,0.2
+C,general,low,0.2
+E,general,low,0.2
+L,general,low,0.2
+Rail-fence Cipher,general,low,0.2
+* The rail fence cipher (also called a zigzag cipher) is a form of transposition,general,low,0.2
+cipher.,general,low,0.2
+"* In a transposition cipher, the order of the alphabets is re-arranged to obtain",general,low,0.2
+the cipher-text.,general,low,0.2
+"* In the rail fence cipher, the plain-text is written downwards and diagonally",general,low,0.2
+on successive rails of an imaginary fence.,general,low,0.2
+"* When we reach the bottom rail, we traverse upwards moving diagonally,",general,low,0.2
+"after reaching the top rail, the direction is changed again. (in a zig-zag",general,low,0.2
+manner),general,low,0.2
+"¢ After each alphabet has been written, the individual rows are combined to",general,low,0.2
+obtain the cipher-text.,general,low,0.2
+For Example:,general,low,0.2
+Text message: GeeksforGeeks,general,low,0.2
+Key: 3,general,low,0.2
+Cipher Text: GsGsekfrek eoe,general,low,0.2
